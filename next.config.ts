@@ -23,7 +23,13 @@ const splineAssetAliasesAbsolute: Record<string, string> = Object.fromEntries(
   ])
 );
 
+// Set only for the GitHub Pages copy, which is a static export served from a
+// sub-path. Vercel and local development leave it empty.
+const basePath = process.env.PAGES_BASE_PATH ?? "";
+
 const nextConfig: NextConfig = {
+  ...(basePath && { output: "export", basePath }),
+  env: { NEXT_PUBLIC_BASE_PATH: basePath },
   // Next.js dev server blocks cross-origin requests to dev-only resources
   // (HMR websocket, on-demand chunks) by default. Without this, opening the
   // "Network" dev URL from another device (phone, other browser) silently
@@ -31,6 +37,8 @@ const nextConfig: NextConfig = {
   // 3D chunk never loads. Add any other LAN IP you test from to this list.
   allowedDevOrigins: ["192.168.1.109", "10.30.1.176", "192.168.1.20", "172.20.10.11"],
   images: {
+    // There is no image optimization server on GitHub Pages.
+    unoptimized: basePath !== "",
     remotePatterns: [
       {
         protocol: "https",

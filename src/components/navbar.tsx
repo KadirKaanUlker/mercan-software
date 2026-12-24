@@ -43,7 +43,7 @@ export function Navbar() {
           aria-label="Mercan Software anasayfa"
         >
           <Image
-            src="/logo-mark.png"
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH}/logo-mark.png`}
             alt="Mercan Software logosu"
             width={32}
             height={32}

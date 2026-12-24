@@ -28,7 +28,7 @@ export function Footer() {
           <div className="max-w-sm">
             <Link href="#top" className="flex items-center gap-2 text-white">
               <Image
-                src="/logo-mark.png"
+                src={`${process.env.NEXT_PUBLIC_BASE_PATH}/logo-mark.png`}
                 alt="Mercan Software logosu"
                 width={32}
                 height={32}

@@ -23,7 +23,7 @@ export function About() {
         <div className="mb-8 flex items-center gap-4 lg:hidden">
           <div className="relative h-28 w-24 shrink-0 overflow-hidden rounded-2xl border border-white/10 sm:h-32 sm:w-28">
             <Image
-              src="/founder-photo.jpg"
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH}/founder-photo.jpg`}
               alt="Kadir Kaan Ülker, Mercan Software Kurucu ve CEO'su, bir konferansta sunum yaparken"
               fill
               sizes="140px"
@@ -41,7 +41,7 @@ export function About() {
             <div className="absolute -inset-4 -z-10 rounded-3xl bg-gradient-to-br from-indigo-500/20 to-cyan-400/20 blur-2xl" />
             <div className="overflow-hidden rounded-3xl border border-white/10">
               <Image
-                src="/founder-photo.jpg"
+                src={`${process.env.NEXT_PUBLIC_BASE_PATH}/founder-photo.jpg`}
                 alt="Kadir Kaan Ülker, Mercan Software Kurucu ve CEO'su, bir konferansta sunum yaparken"
                 width={1100}
                 height={1321}
