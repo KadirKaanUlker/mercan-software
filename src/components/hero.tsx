@@ -33,7 +33,7 @@ export function Hero() {
               Kurucu &amp; CEO: Kadir Kaan Ülker
             </span>
 
-            <h1 className="mt-6 bg-gradient-to-b from-neutral-50 to-neutral-400 bg-clip-text text-4xl font-bold text-transparent sm:text-5xl md:text-6xl">
+            <h1 className="mt-6 bg-gradient-to-b from-neutral-50 to-neutral-400 bg-clip-text text-4xl font-bold text-transparent sm:text-5xl md:text-[3.25rem] md:leading-[1.15]">
               Fikirlerinizi Ölçeklenebilir Yazılımlara Dönüştürüyoruz
             </h1>
 
