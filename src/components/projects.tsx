@@ -12,6 +12,7 @@ const PROJECTS = [
     image:
       'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80',
     upcoming: false,
+    concept: true,
   },
   {
     title: 'Saha Ekibi Yönetim Uygulaması',
@@ -21,6 +22,7 @@ const PROJECTS = [
     image:
       'https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=900&q=80',
     upcoming: false,
+    concept: true,
   },
   {
     title: 'Mercan Randevu Sistemi',
@@ -30,6 +32,7 @@ const PROJECTS = [
     image:
       'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80',
     upcoming: true,
+    concept: false,
   },
 ] as const
 
@@ -49,7 +52,7 @@ export function Projects() {
             id="projeler-baslik"
             className="mt-3 text-3xl font-bold text-white sm:text-4xl"
           >
-            Hayata geçirdiğimiz işlerden bazıları
+            Konsept çalışmalarımız ve yaklaşan ürünümüz
           </h2>
         </div>
 
@@ -67,6 +70,11 @@ export function Projects() {
                   sizes="(min-width: 1024px) 33vw, 100vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
+                {project.concept && (
+                  <span className="absolute top-3 right-3 inline-flex items-center rounded-full bg-black/80 px-2.5 py-1 text-xs font-semibold text-white">
+                    Konsept Çalışma
+                  </span>
+                )}
                 {project.upcoming && (
                   <span className="absolute top-3 right-3 inline-flex items-center gap-1 rounded-full bg-cyan-400 px-2.5 py-1 text-xs font-semibold text-black">
                     <Clock className="h-3 w-3" aria-hidden="true" />

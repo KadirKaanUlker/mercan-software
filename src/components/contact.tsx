@@ -65,10 +65,14 @@ export function Contact() {
             >
               <CheckCircle2 className="h-10 w-10 text-cyan-400" aria-hidden="true" />
               <p className="mt-4 text-lg font-semibold text-white">
-                Mesajınız alındı!
+                Bu bir demo formudur
               </p>
               <p className="mt-2 text-sm text-neutral-400">
-                En kısa sürede size dönüş yapacağız.
+                Mesajınız gönderilmedi. Bize ulaşmak için{' '}
+                <a href="mailto:kadirkaanulker@gmail.com" className="text-cyan-400 underline">
+                  e-posta gönderin
+                </a>
+                .
               </p>
             </div>
           ) : (

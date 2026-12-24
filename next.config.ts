@@ -29,7 +29,7 @@ const nextConfig: NextConfig = {
   // "Network" dev URL from another device (phone, other browser) silently
   // fails to load anything fetched after the initial page — e.g. the Spline
   // 3D chunk never loads. Add any other LAN IP you test from to this list.
-  allowedDevOrigins: ["192.168.1.109", "10.30.1.176", "192.168.1.20"],
+  allowedDevOrigins: ["192.168.1.109", "10.30.1.176", "192.168.1.20", "172.20.10.11"],
   images: {
     remotePatterns: [
       {
