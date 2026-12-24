@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,63643,a=>{a.q("/mercan-software/_next/static/media/hana-ui.3n_7yumpyrd4r.wasm")}]);

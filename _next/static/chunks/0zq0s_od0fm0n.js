@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,86097,a=>{"use strict";var b=a.i(34976);a.i(86609),a.S([b,"updateDocumentSchema,Ta"],86097)}]);
